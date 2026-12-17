@@ -7,5 +7,5 @@ node_modules/
 *.crx
 *.zip
 builds/
-dist/*.map
+dist/
 supabase/.temp/

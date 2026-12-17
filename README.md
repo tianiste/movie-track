@@ -65,7 +65,7 @@ Chrome Web Store review is in progress. Until the listing is public, use the lat
 
 ### Manual Install
 
-1. Download or clone this repository.
+1. Download or clone this repository. The compiled `dist/` folder is not committed, so the build step below is required.
 2. Install dependencies:
 
    ```sh
